@@ -1,56 +1,87 @@
 # Cisco Networking Projects
 
-A collection of practical computer networking projects developed using **Cisco Packet Tracer**. This repository demonstrates my understanding of network configuration, routing, switching, network services, and troubleshooting.
+![Cisco Networking](https://img.shields.io/badge/Cisco-Packet%20Tracer-blue?style=for-the-badge&logo=cisco)
+![Networking](https://img.shields.io/badge/Networking-Lab%20Projects-green?style=for-the-badge)
 
-## About Me
-
-I am Adane Dessie, a Computer Science graduate from the University of Gondar, interested in computer networking, network administration, software development, and IT infrastructure.
-
-## Technologies and Tools
-
-- Cisco Packet Tracer
-- Cisco IOS CLI
-- Routers and Switches
-- IPv4 Addressing and Subnetting
-- VLANs and Trunking
-- DHCP and DNS
-- Static and Dynamic Routing
-- Access Control Lists (ACLs)
+A collection of practical Cisco networking projects developed and tested with **Cisco Packet Tracer**.
 
 ## Projects
 
-| No. | Project | Main Concepts |
-|---|---|---|
-| 01 | Basic Network Configuration | IP addressing, connectivity |
-| 02 | VLAN Configuration | VLANs, trunking |
-| 03 | DHCP Configuration | Automatic IP assignment |
-| 04 | Routing Configuration | Static routing, OSPF |
-| 05 | Network Security | ACLs, access control |
-
-*Project descriptions and files will be added as each project is completed.*
+| No. | Project | Focus |
+|---:|---|---|
+| 01 | [Basic Network Configuration](01-Basic-Network-Configuration/) | End-device addressing and basic connectivity |
+| 02 | [VLAN Configuration](02-VLAN-Configuration/) | VLANs, trunking, and inter-VLAN routing |
+| 03 | [Router DHCP Configuration](03-Router-DHCP-Configuration/) | DHCP pools and automatic IP assignment |
+| 04 | [Static and Dynamic Routing](04-Static-and-Dynamic-Routing/) | Routing between networks |
+| 05 | [ACL and Network Security](05-ACL-and-Network-Security/) | Access control and network security |
 
 ## Repository Structure
 
-Each project includes:
-- Packet Tracer simulation file (`.pkt`)
-- Network topology screenshots
-- Configuration commands
-- Project documentation
-- Testing and verification results
+```text
+Cisco-Networking-Projects/
+│
+├── README.md
+│
+├── 01-Basic-Network-Configuration/
+│   ├── basic-network.pkt
+│   ├── topology.png
+│   ├── configuration.txt
+│   └── README.md
+│
+├── 02-VLAN-Configuration/
+│   ├── vlan-project.pkt
+│   ├── topology.png
+│   ├── switch-config.txt
+│   └── README.md
+│
+├── 03-Router-DHCP-Configuration/
+│   ├── dhcp-project.pkt
+│   ├── topology.png
+│   ├── router-config.txt
+│   └── README.md
+│
+├── 04-Static-and-Dynamic-Routing/
+│   ├── routing-project.pkt
+│   ├── topology.png
+│   └── README.md
+│
+└── 05-ACL-and-Network-Security/
+    ├── acl-project.pkt
+    ├── topology.png
+    └── README.md
+```
 
-## Learning Objectives
+## Technologies and Skills
 
-- Understand practical network design.
-- Configure routers and switches.
-- Implement network services.
-- Troubleshoot connectivity problems.
-- Improve network security and administration skills.
+- Cisco Packet Tracer
+- Cisco IOS CLI
+- IPv4 addressing and subnetting
+- VLANs and IEEE 802.1Q trunking
+- DHCP configuration
+- Router-on-a-stick
+- Static and dynamic routing
+- ACLs and network security
 
-## Connect With Me
+## Getting Started
 
-- GitHub: https://github.com/Adane-19
-- LinkedIn: https://www.linkedin.com/in/adane-dessie-b22801372
+1. Install Cisco Packet Tracer.
+2. Clone this repository:
+
+```bash
+git clone https://github.com/Adane-19/Cisco-Networking-Projects.git
+cd Cisco-Networking-Projects
+```
+
+3. Open the `.pkt` file for the project you want to inspect.
+4. Use simulation or real-time mode to test connectivity and configurations.
+
+## Author
+
+**Adane Dessie**
+
+- GitHub: [Adane-19](https://github.com/Adane-19)
+- LinkedIn: [Adane Dessie](https://www.linkedin.com/in/adane-dessie-b22801372)
 
 ---
 
-**Build Networks. Solve Problems. Keep Learning.**
+**Build. Configure. Connect. Troubleshoot.**
