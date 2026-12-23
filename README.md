@@ -14,6 +14,7 @@ A collection of practical Cisco networking projects developed and tested with **
 | 03 | [Router DHCP Configuration](03-Router-DHCP-Configuration/) | DHCP pools and automatic IP assignment |
 | 04 | [Static and Dynamic Routing](04-Static-and-Dynamic-Routing/) | Routing between networks |
 | 05 | [ACL and Network Security](05-ACL-and-Network-Security/) | Access control and network security |
+| 02 | [Vic Modern Hotel Network](02-Vic-Modern-Hotel-Network/) | VLANs, OSPF, DHCP, SSH, wireless, and port security |
 
 ## Repository Structure
 
@@ -45,9 +46,15 @@ Cisco-Networking-Projects/
 │   ├── topology.png
 │   └── README.md
 │
-└── 05-ACL-and-Network-Security/
-    ├── acl-project.pkt
-    ├── topology.png
+├── 05-ACL-and-Network-Security/
+│   ├── acl-project.pkt
+│   ├── topology.png
+│   └── README.md
+│
+└── 02-Vic-Modern-Hotel-Network/
+    ├── Vic-Modern-Hotel-Network.pkt
+    ├── screenshots/
+    ├── configurations/
     └── README.md
 ```
 
