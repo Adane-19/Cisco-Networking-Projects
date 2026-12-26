@@ -15,6 +15,7 @@ A collection of practical Cisco networking projects developed and tested with **
 | 04 | [Static and Dynamic Routing](04-Static-and-Dynamic-Routing/) | Routing between networks |
 | 05 | [ACL and Network Security](05-ACL-and-Network-Security/) | Access control and network security |
 | 02 | [Vic Modern Hotel Network](02-Vic-Modern-Hotel-Network/) | VLANs, OSPF, DHCP, SSH, wireless, and port security |
+| 06 | [Campus Network Design](06-Campus-Network-Design/) | Hierarchical enterprise design with VLANs, DHCP, and RIPv2 |
 
 ## Repository Structure
 
@@ -51,8 +52,14 @@ Cisco-Networking-Projects/
 │   ├── topology.png
 │   └── README.md
 │
-└── 02-Vic-Modern-Hotel-Network/
+├── 02-Vic-Modern-Hotel-Network/
     ├── Vic-Modern-Hotel-Network.pkt
+    ├── screenshots/
+    ├── configurations/
+    └── README.md
+│
+└── 06-Campus-Network-Design/
+    ├── campus-network-design.pkt
     ├── screenshots/
     ├── configurations/
     └── README.md
